@@ -1,0 +1,550 @@
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: rgb(0, 0, 0);
+  text-transform: capitalize;
+}
+
+:root {
+  --bg--hover: #e4b95b;
+  --bg--color: #fafafa;
+}
+
+.container {
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Quicksand", sans-serif;
+  background-color: var(--bg--color);
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  margin-top: 100px;
+}
+
+.title {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.title h1 {
+  font-size: 40px;
+  letter-spacing: 1px;
+}
+
+.title p {
+  letter-spacing: 2px;
+  padding: 10px;
+  font-size: 13px;
+}
+
+/* HEADER - START  */
+header {
+  background: rgb(0, 0, 0);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header .logo img {
+  width: 100px;
+  height: 100px;
+  margin: 0 40px;
+}
+
+header nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 4rem;
+  margin: 0 3rem;
+}
+
+header nav ul li a {
+  color: black;
+  padding: 6px 20px;
+  font-weight: 900;
+  color: white;
+  transition: 0.4s all ease;
+}
+
+/* header - end */
+
+/* home start  */
+#home {
+  background: url("home_bg.jpeg") center center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+#home .content {
+  text-align: center;
+  font-family: sans-serif;
+  background-image: linear-gradient(to right, #000000e5, #00000088);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+#home .content h1 {
+  font-size: 70px;
+  margin: 10px 0;
+  font-weight: 400;
+  color: white;
+}
+
+#home .content h1 span {
+  color: var(--bg--hover);
+}
+
+#home .content p {
+  font-size: 20px;
+  letter-spacing: 2px;
+  color: white;
+}
+
+#home .content a,
+#about .row .col a {
+  background-color: rgba(102, 51, 153, 0);
+  margin: 10px 5px;
+  padding: 13px 30px;
+  border: 1px solid var(--bg--hover);
+  border-radius: 10px;
+  transition: 0.4s all ease;
+}
+
+#home .content a:hover,
+#about .row .col a:hover {
+  background-color: var(--bg--hover);
+}
+
+header nav ul li a:hover {
+  color: var(--bg--hover);
+  border-bottom: 2px solid var(--bg--hover);
+  display: inline-block;
+}
+
+/* home - end  */
+
+/* about - start */
+#about .row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3rem;
+}
+
+#about .row .col {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+#about .row .col a {
+  margin-top: 100px;
+  color: black;
+}
+
+/* about - end */
+#offer .row {
+  background: url(offer-background.jpg) center center /cover no-repeat;
+  width: 100%;
+}
+
+#offer .row .col {
+  margin: 80px 0;
+}
+
+#offer .row {
+  gap: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  text-align: center;
+}
+
+#offer .row .col img {
+  height: 200px;
+  margin: 20px 0;
+}
+
+#offer .row .col h1 {
+  color: white;
+  padding: 20px;
+}
+
+#offer .row .col p {
+  color: white;
+}
+
+#offer .row .col i small {
+  color: white;
+  text-decoration: line-through;
+}
+
+#offer .row .col i {
+  color: var(--bg--hover);
+}
+
+/* offer - end  */
+/* menu - start  */
+#menu .container .row {
+  display: flex;
+  gap: 50px;
+  justify-content: space-between;
+}
+
+#menu .container .row .item {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin: 30px 0;
+}
+#menu .container .row .item img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+#menu .container .row .item div h3 {
+  padding: 7px 2px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px dotted rgba(0, 0, 0, 0.4);
+}
+
+#menu .container .row .item div h3 span {
+  color: var(--bg--hover);
+  margin-right: 40px;
+}
+
+#menu .container .row .item:hover div h3 span {
+  transition: 0.4s;
+}
+
+#menu .container .row .item:hover div h3 span {
+  transform: scale(1.2);
+}
+
+/* menu end  */
+
+/* time-table start  */
+#time-table {
+  background: url(daytime_bg.jpeg) center center/cover no-repeat;
+}
+
+#time-table .container {
+  padding: 4rem 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  column-gap: 20px;
+  text-align: center;
+}
+
+#time-table .container .col * {
+  margin: 7px 0;
+  letter-spacing: 1px;
+}
+
+/* timetable - end  */
+
+/* gallery start  */
+#gallery {
+  background: url(offer-background.jpg);
+  text-align: center;
+}
+
+#gallery .container {
+  padding: 30px 0;
+}
+
+#gallery .container .title h1 {
+  color: white;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  padding: 20px 0;
+}
+
+#gallery .container .col img {
+  margin: 20px;
+  width: 280px;
+  height: 200px;
+  border-radius: 15px;
+  opacity: 0.8;
+}
+
+#gallery .container .col img:hover {
+  opacity: 1;
+}
+
+/* end gallery  */
+/* start contact  */
+#contact {
+  min-height: 400px;
+  margin-bottom: 180px;
+}
+
+#contact .container .row {
+  display: flex;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 3rem;
+}
+
+/* col - 1 */
+#contact .container .row .col * {
+  max-width: 70%;
+  margin: 10px 0;
+}
+
+#contact .container .row .col .icon p i {
+  margin: 0 10px;
+}
+
+#contact .container .row .col .icons i {
+  font-size: 20px;
+  padding: 15px;
+  margin: 10px 5px;
+  background-color: #000000;
+  color: white;
+  border-radius: 50%;
+  transition: 0.3s ease all;
+}
+
+#contact .container .row .col .icons i:hover {
+  background-color: white;
+  color: black;
+  border: 1px solid black;
+}
+
+/* col 2  */
+#contact .container .col2 form input {
+  width: 100%;
+  margin: 10px 0;
+  border-radius: 40px;
+  padding: 15px;
+}
+
+#contact .container .col2 form button {
+  width: 100%;
+  border-radius: 40px;
+  padding: 13px;
+  background-color: var(--bg--hover);
+  font-weight: 700;
+  border: none;
+  margin: 20px 0;
+  transition: all ease 0.3s;
+}
+
+#contact .container .col2 form button:hover {
+  background-color: black;
+  color: #fff;
+}
+/* contact end  */
+/* يلعن ميتين ام دا مجال  */
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 992px) {
+
+  .container {
+    width: 90%;
+  }
+
+  /* HEADER */
+  header {
+    flex-direction: column;
+    padding: 15px 0;
+  }
+
+  header .logo img {
+    margin: 0;
+  }
+
+  header nav ul {
+    gap: 1.5rem;
+    margin: 20px 0;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  /* HOME */
+  #home .content h1 {
+    font-size: 50px;
+  }
+
+  #home .content p {
+    font-size: 16px;
+    padding: 0 20px;
+  }
+
+  /* ABOUT */
+  #about .row {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  #about .row .col {
+    align-items: center;
+  }
+
+  #about .row img {
+    width: 100%;
+  }
+
+  /* OFFER */
+  #offer .row {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  /* MENU */
+  #menu .container .row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  /* TIME TABLE */
+  #time-table .container {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 30px;
+  }
+
+  /* CONTACT */
+  #contact .container .row {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  #contact .container .row .col *,
+  #contact .container .col2 form input,
+  #contact .container .col2 form button {
+    max-width: 100%;
+  }
+}
+
+/* MOBILE*/
+
+@media (max-width: 768px) {
+
+  .title h1 {
+    font-size: 30px;
+  }
+
+  .title p {
+    font-size: 12px;
+  }
+
+  /* HEADER */
+  header nav ul {
+    gap: 10px;
+  }
+
+  header nav ul li a {
+    padding: 5px 10px;
+    font-size: 14px;
+  }
+
+  /* HOME */
+  #home .content h1 {
+    font-size: 35px;
+  }
+
+  #home .content p {
+    font-size: 14px;
+    letter-spacing: 1px;
+  }
+
+  #home .content a,
+  #about .row .col a {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  /* MENU */
+  #menu .container .row .item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #menu .container .row .item img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+  }
+
+  #menu .container .row .item div h3 {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  #menu .container .row .item div h3 span {
+    margin-right: 0;
+  }
+
+  /* GALLERY */
+  #gallery .container .col img {
+    width: 100%;
+    height: auto;
+    margin: 10px 0;
+  }
+
+  /* TIME TABLE */
+  #time-table .container {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+@media (max-width: 480px) {
+
+  #home .content h1 {
+    font-size: 28px;
+  }
+
+  #home .content p {
+    font-size: 13px;
+  }
+
+  header .logo img {
+    width: 80px;
+    height: 80px;
+  }
+
+  #offer .row .col img {
+    width: 150px;
+    height: auto;
+  }
+
+  #menu .container .row .item img {
+    width: 90px;
+    height: 90px;
+  }
+}
